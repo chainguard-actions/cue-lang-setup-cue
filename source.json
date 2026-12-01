@@ -4,8 +4,13 @@
   "version": "v1.0.1",
   "commit_sha": "a93fa358375740cd8b0078f76355512b9208acb1",
   "url": "https://github.com/cue-lang/setup-cue",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/cue-lang/setup-cue/v1.0.1/sha256-d7054910d3cf521ebac8935b135939d1bfe1a005284a669f244d1d96bf8d1b67.tar.gz",
+    "sha256": "d7054910d3cf521ebac8935b135939d1bfe1a005284a669f244d1d96bf8d1b67",
+    "size_bytes": 269114
+  }
 }
